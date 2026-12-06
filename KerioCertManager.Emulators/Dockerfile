@@ -7,7 +7,7 @@ COPY ["KerioCertManager.Emulators/", "KerioCertManager.Emulators/"]
 RUN dotnet publish "KerioCertManager.Emulators/KerioCertManager.Emulators.csproj" -c Release -o /publish /p:UseAppHost=false
 
 # Не chiseled: эмулятору нужен системный пакет корней, чтобы собрать пакет доверия для сервиса.
-FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble@sha256:1a48394b6f29d3a32c79d9edecd4abda0ecbe8776d567dbfc4590ed6979c740c
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5
 WORKDIR /app
 COPY --from=build /publish .
 ENV EMULATOR_DATA=/data
