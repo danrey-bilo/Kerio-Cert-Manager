@@ -2,7 +2,7 @@
 
 # ⚠ Именно `-extra`: в нём ICU и tzdata; в образе нет оболочки — `RUN` в последней стадии невозможен.
 # ⚠ Собирать с `--pull`, иначе базовый образ возьмётся из кэша со старыми уязвимостями.
-FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:a9298ccc39c6258ae71228479e2f3f8d2ceb6639a9927262a4b0ff7d319a0e7e AS base
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:34effe1dcde0312696c4d45bcb8782f8b3f8dbc7b05510e4c80b3d7ba23252b6 AS base
 WORKDIR /app
 EXPOSE 8001
 
