@@ -7,7 +7,7 @@ WORKDIR /app
 EXPOSE 8001
 
 # Веб-панель; манифесты отдельно — слой `npm ci` кэшируется.
-FROM node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS web
+FROM node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 AS web
 WORKDIR /web
 COPY ["KerioCertManager.Web/package.json", "KerioCertManager.Web/package-lock.json", "./"]
 RUN npm ci --no-audit --no-fund --ignore-scripts
